@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Triomphe RP — Panel admin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="brand">
+          <span>Triomphe RP</span>
+          <small>Panel administration V1</small>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Accueil</a>
+          <a href="wiki.html">Wiki / Règlement</a>
+          <a href="vehicles.html">Véhicules</a>
+          <a href="factions.html">Factions</a>
+          <a href="team.html">Équipe</a>
+          <a href="history.html">Historique</a>
+          <a class="active" href="admin.html">Panel admin</a>
+        </nav>
+        <button class="toggle" type="button" data-theme-toggle>
+          Mode sombre
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>Panel admin (V1)</h1>
+      <p class="muted">
+        Accès réservé au staff. Cette version permet une édition simple du wiki
+        et l’ajout manuel des entrées d’historique.
+      </p>
+
+      <div class="hero-grid">
+        <div class="card">
+          <h3>Éditer une section du wiki</h3>
+          <p class="muted">
+            Copier/coller le contenu officiel validé. Une validation staff est
+            recommandée avant publication.
+          </p>
+          <label class="muted" for="wiki-edit">Contenu</label>
+          <textarea
+            id="wiki-edit"
+            rows="6"
+            style="
+              width: 100%;
+              padding: 0.75rem;
+              border-radius: 10px;
+              border: 1px solid var(--border);
+              background: var(--surface);
+              color: var(--text);
+            "
+            placeholder="Coller la section mise à jour..."
+          ></textarea>
+        </div>
+        <div class="card">
+          <h3>Ajouter une entrée d’historique</h3>
+          <p class="muted">
+            Renseignez la section modifiée et une description claire du
+            changement.
+          </p>
+          <div class="list">
+            <div>
+              <label class="muted" for="history-section">Section</label>
+              <input
+                id="history-section"
+                type="text"
+                placeholder="Ex : Règlement illégal"
+                style="
+                  width: 100%;
+                  padding: 0.65rem;
+                  border-radius: 10px;
+                  border: 1px solid var(--border);
+                  background: var(--surface);
+                  color: var(--text);
+                "
+              />
+            </div>
+            <div>
+              <label class="muted" for="history-desc">Description</label>
+              <input
+                id="history-desc"
+                type="text"
+                placeholder="Résumé du changement"
+                style="
+                  width: 100%;
+                  padding: 0.65rem;
+                  border-radius: 10px;
+                  border: 1px solid var(--border);
+                  background: var(--surface);
+                  color: var(--text);
+                "
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <small>Authentification staff prévue en V2.</small>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
